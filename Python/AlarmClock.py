@@ -8,7 +8,7 @@ find.geometry("400x400")
 def Threading():
     t1=Thread(target=alarm)
     t1.start()
- 
+ #alarm change 
 def alarm():
     while True:
         set_alarm_time = f"{hur.get()}:{min.get()}:{sec.get()}"
